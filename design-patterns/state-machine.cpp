@@ -1,6 +1,11 @@
 #include <iostream>
 #include <memory>
 
+/*
+    Use the state machine pattern when the same object has different behavior
+    based on some condition or state, and we want to make transitions easy.
+*/
+
 class VendingMachine;
 
 class VendingMachineState

@@ -39,7 +39,7 @@ public:
 
     void detach(Observer* observer) override
     {
-        std::ranges::remove(observers, observer), observers.end();
+        std::ranges::remove(observers, observer);
     }
 
     void setPrice(double newPrice)
